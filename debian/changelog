@@ -1,3 +1,11 @@
+nemo (6.6.3+zena+eject1) zena; urgency=medium
+
+  * places-sidebar: keep ejecting devices visible until the eject completes
+    (local build of https://github.com/linuxmint/nemo/pull/3816, pending
+    upstream review; prevents silent data loss on removable-media eject)
+
+ -- Luca Boschetto <l.boschetto@gmail.com>  Sat, 26 Jul 2026 18:30:00 +0200
+
 nemo (6.6.3) zena; urgency=medium
 
   [ Michael Webster ]
